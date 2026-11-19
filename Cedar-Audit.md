@@ -27,9 +27,9 @@ Cedar County's routine 2026 post-election audit is recorded on **Cedar County "M
 
 ## Cedar correlated not-voting chart
 
-![Uses Attorney General race numbers from Cedar’s audit context, per Morissa Benson. Left: in audited Precincts 6, 8 and 13 (2026), 26.87% of ballots were not cast for Ricketts in the U.S. Senate (Ricketts vs Osborn) race, against 21.61% not cast for Hilgers in the Attorney General (Hilgers) race, a 5.26-point difference. Right: countywide, the share of ballots not cast for Sherry Jones in State Board of Education District 6 (Sherry Jones) rose from 44.22% (2022) to 49.23% (2026)*, a 5.01-point rise. “Not cast for the candidate” includes votes for other candidates, write-ins, overvotes and blanks; it is not the undervote rate. The two differences are similar in size. That they are linked is a hypothesis these four figures do not test.](images/Cedar_County_Correlated_Not_Voting.png)
+![Uses Attorney General race numbers from Cedar’s audit context, per Morissa Benson. Left: in audited Precincts 6, 8 and 13 (2026), 26.87% of ballots were not cast for Ricketts in the U.S. Senate (Ricketts vs Osborn) race, against 21.61% not cast for Hilgers in the Attorney General (Hilgers) race, a 5.26-point difference. Right: countywide, the share of ballots not cast for Sherry Jones in State Board of Education District 6 (Sherry Jones) rose from 44.22% (2022) to 49.23% (2026)*, a 5.01-point rise. “Not cast for the candidate” includes votes for other candidates, write-ins, overvotes and blanks; it is not the undervote rate. The two differences are similar in size. That they are linked is a hypothesis these four figures do not test.](https://raw.githubusercontent.com/mbenson8989/Nebraska-Election-Analysis-/main/Cedar_County_Correlated_Not_Voting.png)
 
-*Uses Attorney General race numbers from Cedar’s audit context, per Morissa Benson. Left: in audited Precincts 6, 8 and 13 (2026), 26.87% of ballots were not cast for Ricketts in the U.S. Senate (Ricketts vs Osborn) race, against 21.61% not cast for Hilgers in the Attorney General (Hilgers) race, a 5.26-point difference. Right: countywide, the share of ballots not cast for Sherry Jones in State Board of Education District 6 (Sherry Jones) rose from 44.22% (2022) to 49.23% (2026)*, a 5.01-point rise. “Not cast for the candidate” includes votes for other candidates, write-ins, overvotes and blanks; it is not the undervote rate. The two differences are similar in size. That they are linked is a hypothesis these four figures do not test.*
+*Uses Attorney General race numbers from Cedar’s audit context, per Morissa Benson. Left: in audited Precincts 6, 8 and 13 (2026), 26.87% of ballots were not cast for Ricketts in the U.S. Senate (Ricketts vs Osborn) race, against 21.61% not cast for Hilgers in the Attorney General (Hilgers) race, a 5.26-point difference. Right: countywide, the share of ballots not cast for Sherry Jones in State Board of Education District 6 (Sherry Jones) rose from 44.22% (2022) to 49.23% (2026)\*, a 5.01-point rise. “Not cast for the candidate” includes votes for other candidates, write-ins, overvotes and blanks; it is not the undervote rate. The two differences are similar in size. That they are linked is a hypothesis these four figures do not test.*
 
 
 AG race numbers appear only in this audit chart, on this page and in the same chart on [Graphs](Graphs). They are not used anywhere else in this wiki.
@@ -58,7 +58,7 @@ Sources: 2022 SOS General Canvass Book (Cedar row, governor); 2026 Cedar County 
 | Total ballots | 4,023 | 4,050* | +27* |
 | Turnout | 70.0% | 70.1%* | flat |
 
-If Democratic votes had tracked registration, 2026 would show about 394. The actual 681\* leaves a gap of about **+287\*** votes (7.2% of the 2026 governor race total). See [Bottom-Up Reverse Math](Bottom-Up-Reverse-Math).
+If Democratic votes had tracked registration, 2026 would show about 394. The actual 681\* leaves a gap of about **+287\*** votes (7.2% of the 2026 governor race total). See [Bottom-Up Reverse Math](Reverse-Math).
 
 ---
-**Related:** [Bottom-Up Reverse Math](Bottom-Up-Reverse-Math) · [Locked Nebraska Formula](Locked-Nebraska-Formula) · [Graphs](Graphs) · [Home](Home)
+**Related:** [Bottom-Up Reverse Math](Reverse-Math) · [Locked Nebraska Formula](Locked-Nebraska-Formula) · [Graphs](Graphs) · [Home](Home)
