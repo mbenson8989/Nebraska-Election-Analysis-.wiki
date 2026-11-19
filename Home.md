@@ -15,8 +15,7 @@ Start with Cedar County. That is where this began: a small all-mail county where
 3. [Locked Nebraska Formula](Locked-Nebraska-Formula): the equation, with a blank fill-in template
 4. [Floor and Ceiling Counties](Floor-and-Ceiling): the counties at the top and bottom of ΔG
 5. [Graphs](Graphs): ΔG scatter, slope chart, stacked bars, vote-share vs registration-loss bars
-6. [93-County Summary PDF](93-County%E2%80%90summary%E2%80%90pdf): all 93 counties, registration and votes (PDF)
-7. [93 County PDF Information](93-County-PDF-Information): the 93-county table of registration, votes and ballots, with percent changes (PDF download)
+6. [93 County PDF Information](93-County-PDF-Information): the 93-county table of registration, votes and ballots, with percent changes (PDF download)
 
 ## Statewide at a glance
 
