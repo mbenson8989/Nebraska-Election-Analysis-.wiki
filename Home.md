@@ -16,7 +16,7 @@ Start with Cedar County. That is where this began: a small all-mail county where
 4. [Floor and Ceiling Counties](Floor-and-Ceiling): the counties at the top and bottom of ΔG
 5. [Graphs](Graphs): ΔG scatter, slope chart, stacked bars, vote-share vs registration-loss bars
 6. [93-County Summary PDF](93-County%E2%80%90summary%E2%80%90pdf): all 93 counties, registration and votes (PDF)
-7. [93-County CVR Request PDF](93-County-CVR-Request-PDF): draft CVR and audit request letters for all 93 counties (PDF download)
+7. [93 County PDF Information](93-County-PDF-Information): the 93-county table of registration, votes and ballots, with percent changes (PDF download)
 
 ## Statewide at a glance
 
