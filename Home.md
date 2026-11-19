@@ -6,7 +6,7 @@
 
 Method developed by Morissa Benson (CD3 Vice Chair, Nebraska GOP). Data: Nebraska Secretary of State (SOS) canvass books, VR Statistics Count Reports, county official reports and the SOS results site, compiled 19 Nov 2026.
 
-## Pages
+## Contents
 
 Start with Cedar County. That is where this began: a small all-mail county where registered Democrats fell from 976 to 826 while Democratic governor votes rose from 466 to 681\*. The pages then build up from Cedar to the 10 all-mail counties, to CD3, and to the statewide formula.
 
