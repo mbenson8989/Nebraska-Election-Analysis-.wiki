@@ -41,13 +41,13 @@ All-mail counties wholly in CD3 (SOS all-mail list; Stanton excluded), largest t
 | Other whole-CD3 counties | 69 | 20.82% → 25.98%* | 19.23% → 16.89% | +5.16 | -2.34 | +7.50 | +5.72 (-3.76 to +19.82) | +21,363 | +16,446 |
 | All 79 whole-CD3 counties | 79 | 20.18% → 25.20%* | 18.90% → 16.54% | +5.02 | -2.36 | +7.38 | +5.73 (-3.76 to +19.82) | +23,087 | +18,229 |
 
-ΔG is positive in 77 of 79 whole-CD3 counties. The exceptions are the two floor counties, McPherson and Hooker (see [Floor and Ceiling Counties](Floor-and-Ceiling-Counties)). The all-mail counties sit in a tight band; their average ΔG is about the same as the rest of CD3.
+ΔG is positive in 77 of 79 whole-CD3 counties. The exceptions are the two floor counties, McPherson and Hooker (see [Floor and Ceiling Counties](Floor-and-Ceiling)). The all-mail counties sit in a tight band; their average ΔG is about the same as the rest of CD3.
 
 > **Hypothesis label.** Turning ΔG into "residual votes" (denominator × ΔG ÷ 100) and calling them injected or offset votes is a hypothesis the arithmetic cannot test. The same number reflects turnout changes, crossover voting and any other cause. Candidate votes are not turnout.
 
-![Cedar residual steps (training guide chart; earlier data).](images/Residual_Training_Guide_Chart_1_-_Cedar_residual_steps.png)
+![Cedar residual steps (training guide chart; earlier data).](https://raw.githubusercontent.com/mbenson8989/Nebraska-Election-Analysis-/main/Residual_Training_Guide_Chart_1_-_Cedar_residual_steps.png)
 
 *Cedar residual steps (training guide chart; earlier data).*
 
 ---
-**Related:** [Cedar County Audit](Cedar-County-Audit) · [Locked Nebraska Formula](Locked-Nebraska-Formula) · [Floor and Ceiling Counties](Floor-and-Ceiling-Counties) · [Home](Home)
+**Related:** [Cedar County Audit](Cedar-Audit) · [Locked Nebraska Formula](Locked-Nebraska-Formula) · [Floor and Ceiling Counties](Floor-and-Ceiling) · [Home](Home)

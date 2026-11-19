@@ -46,13 +46,13 @@ Every state will have its own floor and ceiling. Those two extremes set the rang
 
 Statewide, ΔG rose in 91 of 93 counties (median about +5.9).
 
-![Ceiling counties: ΔG by population (Nov 17 data*).](images/Ceiling_Counties_DeltaG_by_Population.png)
+![Ceiling counties: ΔG by population (Nov 17 data*).](https://raw.githubusercontent.com/mbenson8989/Nebraska-Election-Analysis-/main/Ceiling_Counties_DeltaG_by_Population.png)
 
-*Ceiling counties: ΔG by population (Nov 17 data*).*
+*Ceiling counties: ΔG by population (Nov 17 data\*).*
 
-![All 93 counties, ΔG in population order, floor McPherson and ceiling Dakota marked (Nov 17 data*).](images/NE_deltaG_by_county_population_order_-_floor_McPherson_ceiling_Dakota.png)
+![All 93 counties, ΔG in population order, floor McPherson and ceiling Dakota marked (Nov 17 data*).](https://raw.githubusercontent.com/mbenson8989/Nebraska-Election-Analysis-/main/NE_deltaG_by_county_population_order_-_floor_McPherson_ceiling_Dakota.png)
 
-*All 93 counties, ΔG in population order, floor McPherson and ceiling Dakota marked (Nov 17 data*).*
+*All 93 counties, ΔG in population order, floor McPherson and ceiling Dakota marked (Nov 17 data\*).*
 
 ---
-**Related:** [Bottom-Up Reverse Math](Bottom-Up-Reverse-Math) · [Graphs](Graphs) · [Locked Nebraska Formula](Locked-Nebraska-Formula) · [Home](Home)
+**Related:** [Bottom-Up Reverse Math](Reverse-Math) · [Graphs](Graphs) · [Locked Nebraska Formula](Locked-Nebraska-Formula) · [Home](Home)

@@ -36,9 +36,9 @@ Earlier runs used total ballots instead of the race total; across 93 counties th
 
 1. **If a county lost Democratic registration, you must run the residual step.** This is the reverse-math step Morissa used to isolate what the numbers should have been. Subtract the registration-share loss from ΔG (line 11) and compute the gap in votes (line 12). Only counties that lost Democratic registration run the residual step. **Non-loss counties** (also called share-gain counties), which gained registered Democrats, as Sarpy and Blaine did, skip line 11 and get raw numbers only.
 2. **The starting point is different in every state. Don't assume Nebraska's numbers carry over.** Each state's overall Democratic share of voters is different, so its starting G values, its typical ΔG, and its county spread will be different too. Run the formula on that state's own canvass and registration reports, and compare its counties against that state's own range, not against Nebraska's figures.
-3. **Always pull out the ceiling and floor counties.** The ceiling counties are the ones with the largest positive ΔG; in Nebraska those are Dakota (+19.80\*), Thurston (+19.47\*) and Colfax (+17.61\*). The floor counties are the ones with negative ΔG; in Nebraska those are McPherson (−3.76\*) and Hooker (−0.62\*). Together they set the range a state works within, and every other county falls between them. The county-level lines and graphs in this wiki ([Graphs](Graphs), [Floor and Ceiling Counties](Floor-and-Ceiling-Counties)) show exactly this pattern. For how to define a state's floor and ceiling, see [How to read floor and ceiling counties](Floor-and-Ceiling-Counties#how-to-read-floor-and-ceiling-counties).
+3. **Always pull out the ceiling and floor counties.** The ceiling counties are the ones with the largest positive ΔG; in Nebraska those are Dakota (+19.80\*), Thurston (+19.47\*) and Colfax (+17.61\*). The floor counties are the ones with negative ΔG; in Nebraska those are McPherson (−3.76\*) and Hooker (−0.62\*). Together they set the range a state works within, and every other county falls between them. The county-level lines and graphs in this wiki ([Graphs](Graphs), [Floor and Ceiling Counties](Floor-and-Ceiling)) show exactly this pattern. For how to define a state's floor and ceiling, see [How to read floor and ceiling counties](Floor-and-Ceiling#how-to-read-floor-and-ceiling-counties).
 
-**Terms used in this wiki** (full definitions on [Floor and Ceiling Counties](Floor-and-Ceiling-Counties#terminology)):
+**Terms used in this wiki** (full definitions on [Floor and Ceiling Counties](Floor-and-Ceiling#terminology)):
 - **Ceiling counties**: residual counties with ceiling-level gaps (highest ΔG: Dakota, Thurston, Colfax, Dodge, Dawson).
 - **Floor**: the lowest-ΔG counties (McPherson, Hooker).
 - **Non-loss counties / share-gain counties**: counties with no Democratic registration loss (Sarpy, Blaine). Raw numbers only; no residual step.
@@ -61,4 +61,4 @@ Earlier runs used total ballots instead of the race total; across 93 counties th
 | 12 | Gap in votes | | +287* |
 
 ---
-**Related:** [Bottom-Up Reverse Math](Bottom-Up-Reverse-Math) · [Floor and Ceiling Counties](Floor-and-Ceiling-Counties) · [Cedar County Audit](Cedar-County-Audit) · [Home](Home)
+**Related:** [Bottom-Up Reverse Math](Reverse-Math) · [Floor and Ceiling Counties](Floor-and-Ceiling) · [Cedar County Audit](Cedar-Audit) · [Home](Home)
