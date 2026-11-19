@@ -6,3 +6,4 @@
 4. [Bottom-Up Reverse Math](Reverse-Math)
 5. [Graphs](Graphs)
 6. [93 County PDF Information](93-County-PDF-Information)
+7. [Locked Nebraska Formula](Locked-Nebraska-Formula)
