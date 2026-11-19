@@ -13,6 +13,18 @@
 
 Earlier runs used total ballots instead of the race total; across 93 counties the two denominators give nearly identical ΔG (r = 0.999).
 
+## Nebraska's equation in final form
+
+This is plain arithmetic applied the same way to every county. It is not a regression: nothing is fitted or estimated, so there is no constant or multiplier.
+
+**ΔG = (S2026 − S2022) − (R2026 − R2022)**
+
+Cedar County plugged in:
+
+**ΔG = (17.20\* − 12.07) − (14.30 − 16.98) = 5.13\* − (−2.68) = +7.81\***
+
+S is Democratic vote share of the governor race total (write-ins included); R is Democratic registration share of total registered voters (active + inactive), Nov 1 VR reports.
+
 ## Blank template
 
 | Line | Item | 2022 | 2026* |
