@@ -12,10 +12,10 @@ Start with Cedar County. That is where this began: a small all-mail county where
 
 1. [Cedar County Audit](Cedar-Audit): what Cedar's routine manual audit covered and found
 2. [Bottom-Up Reverse Math](Reverse-Math): Cedar → the 10 all-mail CD3 counties → all of CD3
-3. Locked Nebraska Formula: the equation, with a blank fill-in template
+3. [Locked Nebraska Formula](Locked-Nebraska-Formula): the equation, with a blank fill-in template
 4. [Floor and Ceiling Counties](Floor-and-Ceiling): the counties at the top and bottom of ΔG
 5. [Graphs](Graphs): ΔG scatter, slope chart, stacked bars, vote-share vs registration-loss bars
-6. 93-County Summary PDF: all 93 counties, registration and votes (PDF)
+6. [93-County Summary PDF](93-County%E2%80%90summary%E2%80%90pdf): all 93 counties, registration and votes (PDF)
 
 ## Statewide at a glance
 
