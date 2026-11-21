@@ -21,11 +21,11 @@ Earlier runs used total ballots instead of the race total; across 93 counties th
 
 Where:
 - S = Surplus, expressed in percentage points
-- D = Democratic registered voters
+- D = Democratic registration share, as a percent of total registration (0–100 scale), not a headcount of registered Democrats
 - 0.36 = Multiplier coefficient
 - 1.5 = Constant offset, in percentage points
 
-Each state gets its own version of this equation with its own multiplier and offset, fitted by graphing that state's counties.
+Each state fits its own multiplier and offset, fitted by graphing that state's counties. D is defined the same way as on the Kansas, South Dakota, Texas and South Carolina pages: the Democratic share of registration in percent.
 
 ### County-level ΔG
 
