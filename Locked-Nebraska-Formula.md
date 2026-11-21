@@ -15,7 +15,19 @@ Earlier runs used total ballots instead of the race total; across 93 counties th
 
 ## Nebraska's equation in final form
 
-This is plain arithmetic applied the same way to every county. It is not a regression: nothing is fitted or estimated, so there is no constant or multiplier.
+### Surplus Equation (Nebraska statewide constant)
+
+**Surplus Equation: S = 0.36 × (D/100) + 1.5**
+
+Where:
+- S = Surplus, expressed in percentage points
+- D = Democratic registered voters
+- 0.36 = Multiplier coefficient
+- 1.5 = Constant offset, in percentage points
+
+Each state gets its own version of this equation with its own multiplier and offset, fitted by graphing that state's counties.
+
+### County-level ΔG
 
 **ΔG = (S2026 − S2022) − (R2026 − R2022)**
 
