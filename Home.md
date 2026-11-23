@@ -1,4 +1,4 @@
-**[State Directory — all states](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/State-Directory)**
+**[All States — Election Analysis Index](https://github.com/mbenson8989/Election-Integrity-Research/wiki/All-States-Election-Analysis-Index)** · [State Directory](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/State-Directory)
 
 # Nebraska 2022 vs 2026 Governor Race: ΔG Method
 
