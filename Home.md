@@ -2,6 +2,8 @@
 
 # Nebraska 2022 vs 2026 Governor Race: ΔG Method
 
+> 📥 **[Resources: shareable graphics and posts](Resources)**: the ten counties where Democratic registration fell but Democratic votes rose, plus the Guarantee Clause graphic.
+
 **Version 2, built Nov 19 2026 08:02 CST**
 
 > **\*2026 figures are unofficial and not certified by the Nebraska Secretary of State.** Governor race unless a page says otherwise. Votes are votes for the Democratic candidate, not a count of registered Democrats who voted. 2022 registration is the Nov 1, 2022 SOS VR report (election time). These pages measure a pattern; they make no claim about intent, fraud or cause.
@@ -18,6 +20,7 @@ Start with Cedar County. That is where this began: a small all-mail county where
 4. [Floor and Ceiling Counties](Floor-and-Ceiling): the counties at the top and bottom of ΔG
 5. [Graphs](Graphs): ΔG scatter, slope chart, stacked bars, vote-share vs registration-loss bars
 6. [93 County PDF Information](93-County-PDF-Information): the 93-county table of registration, votes and ballots, with percent changes (PDF download)
+7. [Resources](Resources): shareable graphics and posts
 
 ## Statewide at a glance
 
