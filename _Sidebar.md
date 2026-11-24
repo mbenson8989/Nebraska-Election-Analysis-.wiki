@@ -9,4 +9,4 @@
 5. [Graphs](Graphs)
 6. [93 County PDF Information](93-County-PDF-Information)
 7. [Locked Nebraska Formula](Locked-Nebraska-Formula)
-8. [Resources: graphics and posts](Resources)
+8. [Resources](Resources)
