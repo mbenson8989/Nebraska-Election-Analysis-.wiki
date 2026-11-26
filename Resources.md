@@ -6,7 +6,10 @@ This page collects the documents, data sources, laws, equipment records, and gra
 
 ## Letter to the Nebraska Attorney General
 
-**Coming soon.** A letter to the Nebraska Attorney General, in PDF and Word, matching the public-records letters posted on the [Texas](https://github.com/mbenson8989/Texas-Election-Analysis/wiki/Resources) and [Kansas](https://github.com/mbenson8989/Kansas-Election-Analysis/wiki/Resources) Resources pages, is not yet in this repository. When those files are ready, they will be posted here as downloadable links.
+A draft template letter that any Nebraska citizen may complete and send to Attorney General Mike Hilgers. It asks the Attorney General to review county refusals to provide cast vote records and to address the integrity of the November 3, 2026 general election under the Guarantee Clause (U.S. Const. art. IV, § 4). It is a draft for the sender to review and send; it has not been sent by this repository.
+
+- [Read the Attorney General letter template](Nebraska-AG-Letter-Template-Hilgers)
+- [Download the Attorney General letter template (Markdown)](https://raw.githubusercontent.com/mbenson8989/Nebraska-Election-Analysis-/main/resources/Nebraska_AG_Letter_Template_Hilgers.md)
 
 ## County clerk letters
 
@@ -214,7 +217,7 @@ Full details are on [Locked Nebraska Formula](Locked-Nebraska-Formula). The [REA
 
 ## Nebraska laws cited in the county clerk letters
 
-The Attorney General letter is not yet posted, so this table lists the statutes cited in the 93 county clerk letters.
+The table below lists statutes cited in the 93 county clerk letters.
 
 | Law | What it covers | Official text |
 |---|---|---|
