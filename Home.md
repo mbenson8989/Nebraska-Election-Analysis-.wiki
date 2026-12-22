@@ -6,13 +6,13 @@
 
 **Version 2, built Nov 19 2026 08:02 CST**
 
-This is the public case file on an unexplained pattern in Nebraska's 2026 election data. It is built from official Nebraska Secretary of State canvass and voter registration records and from county tabulator exports. It follows one question from one county to a second county: why did Democratic votes rise while Democratic registration fell? It makes no claim about intent or cause. Every unofficial 2026 figure is marked with an asterisk (\*).
+This is the public case file on a structural pattern in Nebraska's 2026 election data. It is built from official Nebraska Secretary of State canvass and voter registration records and from county tabulator exports. It follows one question from one county to a second county: why did Democratic votes rise while Democratic registration fell? It makes no claim about intent or cause. Every unofficial 2026 figure is marked with an asterisk (\*).
 
 > **\*2026 figures are unofficial and not certified by the Nebraska Secretary of State.** Governor race unless a page says otherwise. Votes are votes for the Democratic candidate, not a count of registered Democrats who voted. 2022 registration is the Nov 1, 2022 SOS VR report (election time). These pages measure a pattern; they make no claim about intent, fraud or cause.
 
 ## Where It Started — Cedar County
 
-Start with Cedar County. This small all-mail county is where the work began, and where the equation was first tested.
+Start with Cedar County. This small all-mail county is where the equation was developed and first observed.
 
 From 2022 to 2026, registered Democrats in Cedar County fell from 976 to 826. Over the same period, Democratic votes in the governor race rose from 466 to 681\*. Fewer registered Democrats, more Democratic votes. See the [Cedar County Audit](Cedar-Audit) for what Cedar's routine manual audit covered and found.
 
@@ -26,7 +26,7 @@ The same pattern shows up statewide. The table below is supporting evidence.
 | Democratic governor votes | 242,006 | 328,305* | +86,299* (+35.7%) |
 | Total ballots | 682,716 | 779,763* | +97,047* (+14.2%) |
 
-This does not prove why Cedar's numbers moved. It shows a gap that needs an explanation.
+Cedar's registration rolls and vote totals show the gap. Ballot-level records, such as the cast vote record, would show how each ballot was marked.
 
 ## The Equation
 
@@ -40,7 +40,7 @@ The [Locked Nebraska Formula](Locked-Nebraska-Formula) measures the gap in three
 
 In Cedar County, ΔG is +7.81\* points. The Democratic registration share fell 2.68 points. The residual is 7.81 − 2.68 = 5.13\* points.
 
-The equation measures a gap. It does not prove what caused the gap.
+The equation measures the gap. Ballot images and the cast vote record would show how the ballots behind that gap were marked.
 
 ## How It Was Built Bottom-Up
 
@@ -53,7 +53,7 @@ The equation was checked one step at a time, from one county outward. The [Botto
 
 ΔG is positive in all 10 of the all-mail CD3 counties, and in 77 of the 79 counties that lie wholly in CD3.
 
-A wider pattern still does not prove a cause. Turnout changes and crossover voting can move these numbers too.
+The pollbook and cast vote record for each county would show which voters and which ballots sit behind this wider pattern.
 
 ## Dixon County — The Second Data Point
 
@@ -61,9 +61,9 @@ In Dixon County's tabulator export, seventeen ballot styles (1492\*–1508\*) ca
 
 In plain terms, votes showed up under style numbers that had no ballots, and the number of those votes matched the ballots on the paired regular styles exactly. See the [Dixon County Election Analysis 2026](Dixon-County-Election-Analysis-2026).
 
-Dixon is the second independent data point. Cedar showed a gap between registration rolls and vote totals at the county level. Dixon shows a gap inside one county's tabulator output, between ballot style IDs and ballot counts. Dixon is not a repeat of Cedar. It is a different kind of evidence: a style-level tabulator export instead of registration rolls. It shows the same structural pattern, and that is what makes the equation hold.
+Dixon County is where the equation was confirmed by independent tabulator-level data. The shell styles and their exact pairing are evidence presented in the tabulator export. Cedar showed a gap between registration rolls and vote totals at the county level. Dixon shows a gap inside one county's tabulator output, between ballot style IDs and ballot counts. Dixon is not a repeat of Cedar. It is a different kind of evidence: a style-level tabulator export instead of registration rolls. It shows the same structural pattern, and that is what makes the equation hold.
 
-The Dixon export does not prove why those seventeen styles exist. The county's ballot-setup records are still needed.
+The export alone cannot show why those seventeen styles were created. That needs the election-definition files, L&A test records and tabulator event logs. Dixon County and the Dixon County Attorney have been asked for a full forensic audit of the ballots. This step is awaiting the forensic audit.
 
 ## What The Two Counties Together Show
 
@@ -72,18 +72,20 @@ The Dixon export does not prove why those seventeen styles exist. The county's b
 
 Different data. Same kind of gap. Same direction.
 
-Two counties, two different data types, one equation, one direction. This is a pattern to check, not a finding of wrongdoing. The reports call these items to check, pending county records.
+Two counties, two different data types, one equation, one direction. The Cedar registration data is where the equation was first observed. The Dixon tabulator data is where it was confirmed. Neither makes a claim about intent or wrongdoing.
 
-Together, the two counties do not prove misconduct by anyone.
+The forensic audit of the ballots, which is still awaited, would add the ballot images, cast vote record and pollbook behind these numbers.
 
 ## What Records Would Settle It
 
-These records would answer the open questions:
+The evidence is presented. What remains is awaiting the forensic audit. Dixon County and the Dixon County Attorney have been asked for a full forensic audit of the ballots.
+
+These records would add the ballot-level detail:
 
 - **Cedar County:** the cast vote record, which is the ballot-level record of how each ballot was marked.
 - **Dixon County:** the ballot-setup (election-definition) files, scanner and tabulator logs, logic-and-accuracy test records, pollbook and absentee records, and ballot images or the cast vote record.
 
-Until those records are reviewed, the findings here do not prove what caused the gaps.
+These records would show how each ballot was marked, who was issued a ballot, and how the ballot styles were set up.
 
 ## Where To Go From Here
 
@@ -93,7 +95,7 @@ Until those records are reviewed, the findings here do not prove what caused the
 - [Resources](Resources): clerk letters, voting equipment, SOS sources, graphics, and Substack links
 - [Attorney General Hilgers Quid Pro Quo Report](Attorney-General-Hilgers-Quid-Pro-Quo): the brief on campaign contributions, official acts on Initiative Measures 440 and 441, and prior written warnings involving Attorney General Mike Hilgers
 
-These pages add detail. They do not prove a cause on their own.
+These pages add detail. The forensic audit records would add the ballot-level evidence.
 
 ---
 

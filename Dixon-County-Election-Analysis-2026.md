@@ -2,7 +2,7 @@
 
 *Dixon County, Nebraska — 2026 General Election Data Analysis*
 
-**PRELIMINARY — UNOFFICIAL 2026 RESULTS (final = false) — PENDING COUNTY RESPONSE**
+**PRELIMINARY — UNOFFICIAL 2026 RESULTS (final = false) — AWAITING THE FORENSIC AUDIT**
 
 *Prepared for general readers · December 18, 2026 · Dixon County only*
 
@@ -12,7 +12,7 @@
 > - **Style-level totals only.** The export gives vote totals for each ballot style. A ballot style is one version of the ballot. The export does **not** give a ballot-level record.
 > - **Not a cast vote record (CVR).** A cast vote record is a ballot-by-ballot list of how each ballot was marked. Dixon County's export is not a CVR.
 > - **No voter information.** No voter IDs or individual voter names exist in the Dixon export.
-> - **Items to check.** Patterns in this report are documented items to check against county records. They are not proof of wrongdoing by anyone.
+> - **Evidence presented.** The patterns in this report are documented evidence from the county's own tabulator export. They make no claim of wrongdoing by anyone. The county records listed in Section 8 would show how and why the shells were created.
 
 ---
 
@@ -141,7 +141,7 @@ The paired styles follow township and village lines:
 - **Precinct 91:** the paired styles 1465\*–1468\* (120\* ballots) are exactly the Galena Township styles. The unpaired styles 1469\*–1472\* (63\* ballots) are the Silvercreek Township styles.
 - **Precincts 62, 79 and 101:** the paired styles are the styles that also carry a village contest: Village of Maskell (1446\*), Village of Newcastle (1450\*), Village of Allen (1457\*) and Village of Waterbury (1475\*, 1476\*).
 
-These are observations about which contests appear on which styles. They are items to check. They do not show why the shells exist.
+These are observations about which contests appear on which styles. The export alone cannot show why the shells exist. That needs the ballot-setup files.
 
 ### 3.4 A question raised about the shell IDs
 
@@ -253,7 +253,7 @@ When the comparison is limited to the same five precincts, most of these gaps sh
 
 ### 5.4 Styles that stand out by more than 15 points
 
-A separate check compared each of the 17 styles with the other 16 styles combined, contest by contest. It flagged every case where a style's share differed by more than 15 percentage points. These flags are items to check, not findings.
+A separate check compared each of the 17 styles with the other 16 styles combined, contest by contest. It flagged every case where a style's share differed by more than 15 percentage points. These flags mark where the style-level export differs. Ballot-level records would show how individual ballots were marked.
 
 - **430 flags** in total: 306 on candidate or measure choices and 124 on undervotes. 185 are in the Democratic Block and 245 in the Republican Block.
 - **Small styles drive most flags.** 278 of the 430 flags are on the five styles with 9 or fewer ballots (1431\*, 1434\*, 1436\*, 1437\*, 1468\*). On a style with a few ballots, one ballot can move a percentage a long way.
@@ -295,7 +295,7 @@ These are facts about how the results were recorded. They do not, by themselves,
 
 ---
 
-## 7. Initiative Measure 442 Votes and a Working Theory
+## 7. Initiative Measure 442 Votes and Where These Ballots Came From
 
 ### 7.1 Countywide results
 
@@ -329,17 +329,17 @@ One explanation offered for review is that the ballots behind these shell-record
 
 This report does **not** treat that as a finding. The export does not show where any ballot came from. It is also stated plainly that **we do not know whether these votes belong to specific voters**. No voter IDs or individual voter names exist in the Dixon export.
 
-> **WORKING THEORY — NOT A PROVEN FINDING**
+> **RECORD GAP — ORIGIN OF THE BALLOTS**
 >
-> **The duplicate / low-propensity-voter theory.** One theory to test is that some ballots could be duplicates, or could be tied to low-propensity voters. A low-propensity voter is a registered voter who rarely votes.
+> **Duplicate / low-propensity-voter explanation.** One explanation offered is that some ballots could be duplicates, or could be tied to low-propensity voters. A low-propensity voter is a registered voter who rarely votes.
 >
-> This is a **hypothesis to test**, not a proven fact. The way to test it is to compare the county's absentee and pollbook records, and ballot-level records, against the shell-paired styles. A pollbook is the list used to record who was issued or returned a ballot.
+> The export alone cannot show this. Settling it means comparing the county's absentee and pollbook records, and ballot-level records, against the shell-paired styles. A pollbook is the list used to record who was issued or returned a ballot.
 
 > **THIN-EVIDENCE FLAG — Origin of the ballots**
 >
 > The aggregate export alone **cannot establish** whether any ballot came from inside or outside Dixon County. It also cannot establish whether any ballot came from a duplicate or a low-propensity voter.
 >
-> Testing that theory needs the county's pollbook and absentee records and ballot-level records. None of these are in the results export.
+> Settling this needs the county's pollbook and absentee records and ballot-level records. None of these are in the results export.
 
 ---
 
@@ -353,16 +353,16 @@ This report does **not** treat that as a finding. The export does not show where
 | Two voting profiles inside the 634\* | Yes, as style totals. | How individual ballots were marked | Ballot images or cast vote record |
 | Tabulator "not performing to spec" | Only that votes appear under 0-ballot style IDs. | Configuration, rejection settings, acceptance behavior | Election-definition file, L&A test records, tabulator event logs |
 | Shell-recorded 442 ballots came from outside the county | No. The export has no origin information. | Geographic origin of any ballot | Pollbook and absentee records, ballot-level records |
-| Duplicate / low-propensity-voter theory | No. This is a theory only. | Whether any ballot was a duplicate or tied to a low-propensity voter | Pollbook and absentee records, ballot-level records |
+| Duplicate / low-propensity-voter explanation | No. The export has no voter or duplicate information. | Whether any ballot was a duplicate or tied to a low-propensity voter | Pollbook and absentee records, ballot-level records |
 
 ---
 
-## 9. Next Steps and Pending County Response
+## 9. Next Steps: Awaiting the Forensic Audit
 
-Further information is being requested from the Dixon County clerk's office and the Dixon County Attorney. The records that would help answer the open questions are listed in Section 8. They include the ballot-setup files, scanner and tabulator logs, logic-and-accuracy test records, and pollbook and absentee records.
+Dixon County and the Dixon County Attorney have been asked for a full forensic audit of the ballots. The records that audit would cover are listed in Section 8. They include the ballot images, the cast vote record, the pollbook, the election-definition (ballot-setup) files, logic-and-accuracy (L&A) test records, and tabulator event logs.
 
-Final findings are pending the county's response. Until then, the patterns in this report remain items to check.
+The tabulator export presents the evidence documented in this report. The next step is awaiting the forensic audit.
 
 ---
 
-*PRELIMINARY — UNOFFICIAL 2026 RESULTS (final = false) — PENDING COUNTY RESPONSE. Dixon County only. 2026 figures are unofficial (final = false) and marked \*. Style-level aggregate totals only, not a cast vote record. No voter IDs or individual voter names exist in the Dixon export.*
+*PRELIMINARY — UNOFFICIAL 2026 RESULTS (final = false) — AWAITING THE FORENSIC AUDIT. Dixon County only. 2026 figures are unofficial (final = false) and marked \*. Style-level aggregate totals only, not a cast vote record. No voter IDs or individual voter names exist in the Dixon export.*
