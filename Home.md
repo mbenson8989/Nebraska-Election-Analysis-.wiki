@@ -28,6 +28,8 @@ The same pattern shows up statewide. The table below is supporting evidence.
 
 Cedar's registration rolls and vote totals show the gap. Ballot-level records, such as the cast vote record, would show how each ballot was marked.
 
+> **Cedar County XML Update:** Cedar County's enhanced XML results file shows **726\*** Initiative 442 vote positions isolated in orphan style 1180, which is credited with zero ballots. Countywide, Initiative 442 falls short of ballots cast by exactly **4\***, the same gap between style 1142's 730\* ballots and style 1180's 726\* positions. Precinct 6's **52\*** blanks match style 1180's **52\*** undervotes on 442. [Read the full Cedar County 726-Ballot Orphan breakdown](Cedar-County-726-Ballot-Orphan).
+
 ## The Equation
 
 Method developed by Morissa Benson (CD3 Vice Chair, Nebraska GOP). Data: Nebraska Secretary of State (SOS) canvass books, VR Statistics Count Reports, county official reports and the SOS results site, compiled 19 Nov 2026.
